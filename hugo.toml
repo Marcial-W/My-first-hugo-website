@@ -1,0 +1,8 @@
+baseURL = 'https://example.org/'
+languageCode = 'en-CN'
+title = 'My First Hugo Site'
+theme = 'ananke'
+
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'

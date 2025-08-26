@@ -1,6 +1,6 @@
 baseURL = 'https://example.org/'
 languageCode = 'en-CN'
-title = 'My First Hugo Site1'
+title = 'My First Hugo Site2'
 theme = 'ananke'
 
 [caches]
